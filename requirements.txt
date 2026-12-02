@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchaudio==2.7.1+cu128
+qwen-tts==0.1.1
+faster-qwen3-tts==0.3.1
+PySide6==6.9.3
+pywin32==311
+comtypes==1.4.13
+sounddevice==0.5.3
+av==18.1.0
+onnxruntime==1.30.0
+flatbuffers==25.12.19

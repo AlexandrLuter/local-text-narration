@@ -1,0 +1,8 @@
+runtime/
+models/
+data/
+reference/
+__pycache__/
+.qa/
+dist/
+*.part

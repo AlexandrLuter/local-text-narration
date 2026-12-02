@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-labelledby="title description">
+<title id="title">Текст превращается в WAV</title><desc id="description">Редактор, синтез Qwen на GPU и звуковой файл.</desc>
+<defs><linearGradient id="wall" x2="1" y2="1"><stop stop-color="#21162b"/><stop offset="1" stop-color="#31203d"/></linearGradient><linearGradient id="pane" x2=".6" y2="1"><stop stop-color="#4d3b5f"/><stop offset="1" stop-color="#21182b"/></linearGradient><linearGradient id="tag" x2="1" y2="1"><stop stop-color="#ffe0ca"/><stop offset="1" stop-color="#eca586"/></linearGradient></defs>
+<rect x="1" y="1" width="838" height="270" rx="22" fill="url(#wall)" stroke="#775a8b" stroke-width="2"/>
+<path d="M251 139h48 M541 139h48" fill="none" stroke="#d7a4be" stroke-width="3.5" stroke-linecap="round"/>
+<path d="m292 131 9 8-9 8m290-16 9 8-9 8" stroke="#d7a4be" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="url(#pane)" stroke="#9779ad" stroke-width="2"><rect x="28" y="35" width="215" height="203" rx="18"/><rect x="312" y="35" width="216" height="203" rx="18"/><rect x="600" y="35" width="212" height="203" rx="18"/></g>
+<g fill="#f4e7fc" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-weight="650" font-size="38"><text x="135" y="205">Текст</text><text x="420" y="205">Qwen</text><text x="706" y="205">WAV</text></g>
+<text x="420" y="66" text-anchor="middle" fill="#e1cce9" font-family="Segoe UI,system-ui,sans-serif" font-size="19">На вашем GPU</text>
+<path d="M85 83h89l15 15v55H85z" fill="#6a5480" stroke="#bd9fd4" stroke-width="2"/>
+<path d="M101 101h55m-55 16h74m-74 17h59" stroke="#e7d6f1" stroke-width="4.5" stroke-linecap="round"/>
+<path id="script-selection" d="M101 117h74" stroke="#ffc1a1" stroke-width="7" stroke-linecap="round"/>
+<path d="M337 124H503" stroke="#7c638c" stroke-dasharray="3 7" stroke-width="2"/>
+<path id="gpu-wave" d="M337 124h16l10-15 11 30 12-52 15 79 15-64 12 38 13-23 11 13 9-6h42" fill="none" stroke="#ffc1a1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M667 78h58l22 24v54h-80z" fill="#7b587e" stroke="#bf92b2" stroke-width="2"/>
+<path id="saved-file" d="M667 78h58l22 24v54h-80zm58 0v24h22m-64 34h15l6-9 7 15 7-11 4 5h11" fill="url(#tag)" stroke="#ffdcbd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
