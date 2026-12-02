@@ -1,20 +1,20 @@
 **English** · [Русский](README.ru.md)
 
-# Local Text Narration · Read text aloud and save WAV on Windows
+# Local Text Narration by LuterForge · Read text aloud and save WAV on Windows
 
-![Local Text Narration: a line of text becomes a waveform for playback or a WAV file](assets/readme/banner.svg)
+![Local Text Narration by LuterForge: a line of text becomes a waveform for playback or a WAV file](assets/readme/banner.svg)
 
-Highlight a paragraph in a Windows app and press **Ctrl+Alt+Space** to hear it. You can also paste a script into the editor and save it as a WAV. Qwen synthesizes Russian and English on a CUDA-capable NVIDIA GPU.
+In Local Text Narration by LuterForge, select a paragraph in a Windows app and press **Ctrl+Alt+Space** to hear it. You can also paste a script into the editor and save it as a WAV. Qwen synthesizes Russian and English on a CUDA-capable NVIDIA GPU.
 
 Start by cloning this repository with a GitHub account that has access. You’ll need Windows x64, Python 3.11 with pip, a driver that supports CUDA 12.8, and an internet connection to install the packages and download the first two models.
 
-![The Windows app saves sample text as preview.wav in the English interface](assets/readme/demo-en.gif)
+![English demo of exporting guest-note.wav, changing the reading speed, and switching the theme](assets/readme/demo-en.gif)
 
-Paste the sample text, choose **Save WAV…** and name the file. The app confirms the save when the audio is ready. [Still frame](assets/readme/demo-en.png)
+Type a sample note, choose **Save WAV…** and save it as `guest-note.wav`. The app confirms the save when the audio is ready. The next chapters play the note at 1.4× and show the switch to Forest Atlas and back to Classic. [Still frame](assets/readme/demo-en.png)
 
 ![A script goes through Qwen on the computer’s GPU and becomes a WAV file](assets/readme/workflow-en.gif)
 
-The app downloads the model files once. During synthesis, the worker loads those files from disk and processes the text locally. [Static diagram](assets/readme/workflow-en.svg)
+Download the models once. Qwen then turns the text into chunks of speech on your GPU, and the app writes them to a WAV file in the folder you choose. [Static diagram](assets/readme/workflow-en.svg)
 
 ## 📥 Quick start
 
@@ -82,10 +82,10 @@ The installation and synthesis were checked on Windows 11 25H2 with an RTX 5070 
 1. Paste this sample script into the editor.
 
    ```text
-   The train leaves at seven. The platform is on the other side of the hall.
+   The spare key is in the blue box.
    ```
 
-2. Choose **Save WAV…** and save as `preview.wav`.
+2. Choose **Save WAV…** and save as `guest-note.wav`.
 3. Wait for **Audio file saved**, then open the file from the folder you chose. With VoiceDesign and the default voice settings, the result is a 24 kHz mono PCM WAV. The exact length depends on the generated speech and speed.
 
 ### Listen to a passage in another app
@@ -121,4 +121,4 @@ Read the [accessibility notes](ACCESSIBILITY.md#english) for keyboard controls a
 
 ## Credits and license
 
-[Third-party components](THIRD_PARTY.md) lists the model and dependency licenses and the architectural reference. The application source has no separate license file.
+Local Text Narration by LuterForge is by Alexandr Luter. It used [LocalText2Voice](https://github.com/estebanstifli/LocalText2Voice) as an architectural reference. See [Third-party components](THIRD_PARTY.md) for model and dependency licenses. The application source has no separate license file.

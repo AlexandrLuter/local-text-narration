@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-labelledby="title description">
-<title id="title">Turn a script into WAV</title><desc id="description">Editor, Qwen synthesis on the GPU and an audio file.</desc>
-<defs><linearGradient id="wall" x2="1" y2="1"><stop stop-color="#21162b"/><stop offset="1" stop-color="#31203d"/></linearGradient><linearGradient id="pane" x2=".6" y2="1"><stop stop-color="#4d3b5f"/><stop offset="1" stop-color="#21182b"/></linearGradient><linearGradient id="tag" x2="1" y2="1"><stop stop-color="#ffe0ca"/><stop offset="1" stop-color="#eca586"/></linearGradient></defs>
-<rect x="1" y="1" width="838" height="270" rx="22" fill="url(#wall)" stroke="#775a8b" stroke-width="2"/>
-<path d="M251 139h48 M541 139h48" fill="none" stroke="#d7a4be" stroke-width="3.5" stroke-linecap="round"/>
-<path d="m292 131 9 8-9 8m290-16 9 8-9 8" stroke="#d7a4be" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="url(#pane)" stroke="#9779ad" stroke-width="2"><rect x="28" y="35" width="215" height="203" rx="18"/><rect x="312" y="35" width="216" height="203" rx="18"/><rect x="600" y="35" width="212" height="203" rx="18"/></g>
-<g fill="#f4e7fc" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-weight="650" font-size="38"><text x="135" y="205">Script</text><text x="420" y="205">Qwen</text><text x="706" y="205">WAV</text></g>
-<text x="420" y="66" text-anchor="middle" fill="#e1cce9" font-family="Segoe UI,system-ui,sans-serif" font-size="19">On your GPU</text>
-<path d="M85 83h89l15 15v55H85z" fill="#6a5480" stroke="#bd9fd4" stroke-width="2"/>
-<path d="M101 101h55m-55 16h74m-74 17h59" stroke="#e7d6f1" stroke-width="4.5" stroke-linecap="round"/>
-<path id="script-selection" d="M101 117h74" stroke="#ffc1a1" stroke-width="7" stroke-linecap="round"/>
-<path d="M337 124H503" stroke="#7c638c" stroke-dasharray="3 7" stroke-width="2"/>
-<path id="gpu-wave" d="M337 124h16l10-15 11 30 12-52 15 79 15-64 12 38 13-23 11 13 9-6h42" fill="none" stroke="#ffc1a1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M667 78h58l22 24v54h-80z" fill="#7b587e" stroke="#bf92b2" stroke-width="2"/>
-<path id="saved-file" d="M667 78h58l22 24v54h-80zm58 0v24h22m-64 34h15l6-9 7 15 7-11 4 5h11" fill="url(#tag)" stroke="#ffdcbd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 298" width="840" height="298" role="img" aria-labelledby="title description">
+<title id="title">Text, local synthesis and WAV</title>
+<desc id="description">A line of text becomes chunks of sound on your GPU. The application saves the chunks as WAV.</desc>
+<defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#635080"/><stop offset="1" stop-color="#30223c"/></linearGradient><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#24192e"/><stop offset="1" stop-color="#39284a"/></linearGradient></defs>
+<rect x="1" y="1" width="838" height="296" rx="22" fill="url(#panel)" stroke="#795b8e" stroke-width="2"/>
+<g fill="none" stroke="#d7a4be" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path id="arrow-in" d="M259 135h33m-8-7 8 7-8 7"/><path id="arrow-out" d="M551 135h34m-8-7 8 7-8 7"/></g>
+<path d="M54 80h164l24 24v68H54z" fill="url(#glass)" stroke="#ae96c0" stroke-width="2.5"/>
+<path d="M217 81v24h24M75 110h109m-109 23h133m-133 21h82" fill="none" stroke="#cab5de" stroke-width="4" stroke-linecap="round"/>
+<path id="input-line" d="M75 133h133" fill="none" stroke="#ffc3a5" stroke-width="7" stroke-linecap="round"/>
+<rect x="311" y="67" width="222" height="111" rx="23" fill="url(#glass)" stroke="#ae96c0" stroke-width="2.5"/>
+<path d="M326 126h192M390 89v72m64-72v72" stroke="#b09cbf" stroke-opacity=".44" stroke-width="1.5" stroke-dasharray="3 5"/>
+<g fill="none" stroke="#ffc3a5" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+<path id="wave-a" d="M328 126h9l5-8 5 15 7-28 8 42 7-35 6 14h10"/>
+<path id="wave-b" d="M395 126h7l5-9 5 19 6-31 7 39 5-30 6 12h10"/>
+<path id="wave-c" d="M460 126h7l5-11 5 21 7-31 6 42 7-37 5 16h13"/>
+</g>
+<path d="M625 70h113l43 38v71H625z" fill="url(#glass)" stroke="#ae96c0" stroke-width="2.5"/>
+<path d="M738 70v38h42" fill="none" stroke="#cbb4db" stroke-width="2"/>
+<g id="file-result"><rect x="642" y="119" width="122" height="44" rx="10" fill="#ffc3a5"/><text x="703" y="150" font-family="Segoe UI,sans-serif" font-size="29" text-anchor="middle" fill="#302038" font-weight="700">WAV</text></g>
+<g fill="#f3e7fb" text-anchor="middle" font-family="Segoe UI,sans-serif" font-weight="650" font-size="36"><text x="149" y="234">Text</text><text x="424" y="234">Qwen on GPU</text><text x="701" y="234">Audio file</text></g>
+<g fill="#d9c7e6" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="24"><text x="149" y="266">In the editor</text><text x="424" y="266">On this PC</text><text x="701" y="266">24 kHz PCM</text></g>
 </svg>
