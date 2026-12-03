@@ -1,10 +1,12 @@
 **English** · [Русский](README.ru.md)
 
-# Local Text Narration by LuterForge · Read text aloud and save WAV on Windows
+# Local Text Narration by LuterForge · Read selected text aloud across Windows apps
 
 ![Local Text Narration by LuterForge: a line of text becomes a waveform for playback or a WAV file](assets/readme/banner.svg)
 
-In Local Text Narration by LuterForge, select a paragraph in a Windows app and press **Ctrl+Alt+Space** to hear it. You can also paste a script into the editor and save it as a WAV. Qwen synthesizes Russian and English on a CUDA-capable NVIDIA GPU.
+Select Russian or English text on a web page, in a document, in a terminal, or in another Windows app. Press **Ctrl+Alt+Space** to hear it read aloud without leaving the window. Local Text Narration by LuterForge works wherever Windows can access or copy the selection. After setup, Qwen generates speech offline on your NVIDIA GPU.
+
+You can also paste text into the editor and save the narration as a WAV file.
 
 Start by cloning this repository with a GitHub account that has access. You’ll need Windows x64, Python 3.11 with pip, a driver that supports CUDA 12.8, and an internet connection to install the packages and download the first two models.
 
